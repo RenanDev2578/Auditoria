@@ -1,3 +1,5 @@
+//require("dotenv").config();
+
 require("express-async-errors");
 const app = require("./app");
 const seedAdmin = require("./src/helpers/seedAdmin");
